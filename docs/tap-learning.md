@@ -137,6 +137,17 @@ one; a quick normalization comparison gave rest-mean subtraction 49.2%, none
 57.8%, rest mean and std 53.0%, per-session z-score of all taps 64.5%. Too few
 sessions to choose; re-run the comparison with four or more.
 
+## Per-wearing covariance experiment
+
+A runnable comparison inspired by Kinesis now tests initial-rest covariance
+alignment against unaligned covariance and our existing EMG features. It guides
+four separate wearings and reports held-out-session results. An offline check
+on three existing sessions reached 69.0% balanced accuracy with unaligned
+covariance, versus 47.2% with initial-rest alignment. See
+[protocol, results and limitations](covariance-experiment.md). A subsequent guided four-session hardware run retained 160 trials and reached
+96.2% with unaligned covariance versus 82.2% with alignment; this is same-day
+held-out-session classification, not live controller accuracy.
+
 ## Next
 
 Data collection is the bottleneck, and the scarce thing is band placements, not

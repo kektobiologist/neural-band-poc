@@ -40,3 +40,6 @@ ruff check instrumentation dashboard
 - activate the `thumb_tap` output live and find the app code that reads the native label table. see [gesture models](gesture-models.md).
 
 the superseded clients and early text exports are in [git history](https://github.com/callbacked/neural-band-poc/tree/36b99eaf37ffd7a6116e563744457bfdd52e1af6).
+
+- [Per-wearing covariance experiment](covariance-experiment.md): Kinesis research follow-up, guided rewear recordings, and held-out-session normalization comparison.
+- [TODOs](../TODO.md): follow-up validation and live tap recognition work.

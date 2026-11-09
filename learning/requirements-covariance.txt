@@ -1,0 +1,5 @@
+# Minimal dependencies for recording and comparing the covariance experiment.
+-r ../requirements.txt
+numpy>=1.26,<3
+scipy>=1.14,<2
+scikit-learn>=1.5,<2
