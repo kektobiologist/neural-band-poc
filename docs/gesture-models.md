@@ -1,5 +1,11 @@
 # gesture models
 
+**October 19 update:** a live read-only inventory now confirms five named
+data-collection model choices, an enabled model-bank source switch, and a newer
+experimental CC identifier. Static Android inspection also recovered a concrete
+model-upload implementation and its protobuf fields. See
+[current model-access findings](model-access-20261019.md). Weights remain unrecovered.
+
 notes from september 14 and 15, 2026. the consumer band now streams readable model scores. eight output channels have been matched to gestures, and the app's native label table names the ninth `thumb_tap`. the weights remain unrecovered.
 
 ## what meta already released

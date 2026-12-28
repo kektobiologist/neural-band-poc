@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1900" viewBox="0 0 1600 1900">
+<title>ESP32-S3 light and fan low-voltage control schematic</title>
+<rect width="1600" height="1900" fill="white"/>
+<text x="55" y="71.80000000000001" font-family="Arial,sans-serif" font-size="40" fill="#152836" font-weight="700">Light + fan — USB-only bench schematic</text>
+<text x="55" y="113.0" font-family="Arial,sans-serif" font-size="25" fill="#536773" font-weight="400">One ESP32-S3 controls both modules • all mains terminals disconnected for initial tests</text>
+<rect x="60" y="255" width="280" height="410" fill="#f2f6f8" stroke="#152836" stroke-width="3"/>
+<text x="85" y="305.76" font-family="Arial,sans-serif" font-size="28" fill="#152836" font-weight="700">U1  ESP32-S3</text>
+<text x="85" y="346.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">USB power only</text>
+<text x="85" y="380.24" font-family="Arial,sans-serif" font-size="22" fill="#152836" font-weight="400">Use board pin labels</text>
+<text x="270" y="430.24" font-family="Arial,sans-serif" font-size="22" fill="#152836" font-weight="400">5V</text>
+<polyline points="340,425 390,425 390,190 1270,190" fill="none" stroke="#b32936" stroke-width="4" stroke-linejoin="round"/>
+<text x="410" y="176.0" font-family="Arial,sans-serif" font-size="25" fill="#b32936" font-weight="700">+5 V</text>
+<text x="240" y="525.24" font-family="Arial,sans-serif" font-size="22" fill="#152836" font-weight="400">GPIO4</text>
+<polyline points="340,520 460,520" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="250" y="630.24" font-family="Arial,sans-serif" font-size="22" fill="#152836" font-weight="400">GND</text>
+<polyline points="340,625 390,625 390,790 1450,790" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<rect x="460" y="508" width="100" height="24" fill="white" stroke="#152836" stroke-width="3"/>
+<polyline points="560,520 780,520" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="450" y="490.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="400">R1  470 Ω</text>
+<polyline points="630,520 630,620" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="630" cy="520" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<polyline points="630,620 630,630" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<rect x="618" y="630" width="24" height="48" fill="white" stroke="#152836" stroke-width="3"/>
+<polyline points="630,678 630,690" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="660" y="661.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="400">R2  10 kΩ</text>
+<polyline points="630,690 630,790" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="630" cy="790" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<circle cx="805" cy="520" r="64" fill="white" stroke="#152836" stroke-width="3"/>
+<polyline points="780,485 780,555" fill="none" stroke="#152836" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="780,502 830,470 830,420 1090,420" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="780,540 830,573 830,790" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="809,558 830,573" fill="none" stroke="#152836" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="830,573 822.0951605654203,559.9802644606922 815.1203022407911,569.745066115173" fill="#152836"/>
+<circle cx="830" cy="790" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<text x="750" y="544.32" font-family="Arial,sans-serif" font-size="21" fill="#152836" font-weight="400">B</text>
+<text x="842" y="461.32" font-family="Arial,sans-serif" font-size="21" fill="#152836" font-weight="400">C</text>
+<text x="846" y="589.32" font-family="Arial,sans-serif" font-size="21" fill="#152836" font-weight="400">E</text>
+<text x="885" y="543.0" font-family="Arial,sans-serif" font-size="25" fill="#152836" font-weight="700">Q1  PN2222ATA</text>
+<text x="885" y="576.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">NPN transistor</text>
+<polyline points="990,190 990,280" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="990" cy="190" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<polyline points="990,280 990,290" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<rect x="978" y="290" width="24" height="48" fill="white" stroke="#152836" stroke-width="3"/>
+<polyline points="990,338 990,350" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="1020" y="321.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="400">R3  10 kΩ</text>
+<polyline points="990,350 990,420" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="990" cy="420" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<rect x="1090" y="370" width="390" height="320" fill="#f2f6f8" stroke="#152836" stroke-width="3"/>
+<text x="1120" y="480.76" font-family="Arial,sans-serif" font-size="28" fill="#152836" font-weight="700">U2  HY-M285</text>
+<text x="1120" y="517.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="400">Low Level Trigger</text>
+<text x="1110" y="412.24" font-family="Arial,sans-serif" font-size="22" fill="#152836" font-weight="400">CH1</text>
+<polyline points="1270,190 1270,370" fill="none" stroke="#b32936" stroke-width="4" stroke-linejoin="round"/>
+<text x="1280" y="351.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">DC+</text>
+<polyline points="1450,690 1450,790" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="1450" cy="790" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<text x="1370" y="671.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">DC−</text>
+<polyline points="1120,545 1445,545" fill="none" stroke="#536773" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="1190" cy="600" r="10" fill="white" stroke="#152836" stroke-width="3"/>
+<circle cx="1340" cy="600" r="10" fill="white" stroke="#152836" stroke-width="3"/>
+<text x="1170" y="585.24" font-family="Arial,sans-serif" font-size="22" fill="#152836" font-weight="400">AC</text>
+<text x="1320" y="585.24" font-family="Arial,sans-serif" font-size="22" fill="#152836" font-weight="400">AC</text>
+<text x="1120" y="644.32" font-family="Arial,sans-serif" font-size="21" fill="#b32936" font-weight="700">Leave BOTH terminals empty</text>
+<text x="80" y="872.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="700">C1  100 µF / 25 V</text>
+<polyline points="120,900 120,925" fill="none" stroke="#b32936" stroke-width="4" stroke-linejoin="round"/>
+<text x="155" y="914.32" font-family="Arial,sans-serif" font-size="21" fill="#b32936" font-weight="400">+5 V</text>
+<polyline points="97,925 143,925" fill="none" stroke="#152836" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="97,945 143,945" fill="none" stroke="#152836" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="120,945 120,970" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="120,970 120,985" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="96,985 144,985" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="104,995 136,995" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="113,1005 127,1005" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="75" y="920.24" font-family="Arial,sans-serif" font-size="22" fill="#b32936" font-weight="400">+</text>
+<text x="155" y="974.32" font-family="Arial,sans-serif" font-size="21" fill="#152836" font-weight="400">GND</text>
+<text x="510" y="872.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="700">C2  100 nF</text>
+<polyline points="550,900 550,925" fill="none" stroke="#b32936" stroke-width="4" stroke-linejoin="round"/>
+<text x="585" y="914.32" font-family="Arial,sans-serif" font-size="21" fill="#b32936" font-weight="400">+5 V</text>
+<polyline points="527,925 573,925" fill="none" stroke="#152836" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="527,945 573,945" fill="none" stroke="#152836" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="550,945 550,970" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="550,970 550,985" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="526,985 574,985" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="534,995 566,995" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="543,1005 557,1005" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="585" y="974.32" font-family="Arial,sans-serif" font-size="21" fill="#152836" font-weight="400">GND</text>
+<polyline points="830,790 830,805" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="806,805 854,805" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="814,815 846,815" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="823,825 837,825" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="855" y="811.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">GND — common low-voltage return</text>
+<text x="875" y="888.0" font-family="Arial,sans-serif" font-size="25" fill="#152836" font-weight="700">GPIO4 HIGH → request ON</text>
+<text x="875" y="928.0" font-family="Arial,sans-serif" font-size="25" fill="#152836" font-weight="700">GPIO4 LOW / reset → request OFF</text>
+<text x="875" y="970.24" font-family="Arial,sans-serif" font-size="22" fill="#536773" font-weight="400">Verify input behavior before appliance testing.</text>
+<text x="55" y="1060.24" font-family="Arial,sans-serif" font-size="22" fill="#152836" font-weight="400">Dots = connected wires. +5 V / GND labels denote the same nets. B/C/E are functions, not physical lead order.</text>
+<polyline points="55,1100 1545,1100" fill="none" stroke="#536773" stroke-width="2" stroke-linejoin="round"/>
+<text x="55" y="1156.28" font-family="Arial,sans-serif" font-size="34" fill="#152836" font-weight="700">Fan dimmer — low-voltage interface</text>
+<text x="55" y="1197.08" font-family="Arial,sans-serif" font-size="24" fill="#536773" font-weight="400">Provisional 3.3 V interface based on board marking; verify Z-C voltage before closing JP1.</text>
+<rect x="60" y="1240" width="280" height="410" fill="#f2f6f8" stroke="#152836" stroke-width="3"/>
+<text x="85" y="1290.76" font-family="Arial,sans-serif" font-size="28" fill="#152836" font-weight="700">Same U1</text>
+<text x="85" y="1328.92" font-family="Arial,sans-serif" font-size="26" fill="#152836" font-weight="700">ESP32-S3</text>
+<text x="260" y="1386.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">3V3</text>
+<polyline points="340,1380 1090,1380" fill="none" stroke="#b32936" stroke-width="4" stroke-linejoin="round"/>
+<text x="240" y="1456.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">GPIO5</text>
+<polyline points="340,1450 1090,1450" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="240" y="1526.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">GPIO6</text>
+<polyline points="340,1520 740,1520" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="748" cy="1520" r="8" fill="white" stroke="#152836" stroke-width="3"/>
+<circle cx="828" cy="1520" r="8" fill="white" stroke="#152836" stroke-width="3"/>
+<polyline points="836,1520 1090,1520" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="700" y="1571.16" font-family="Arial,sans-serif" font-size="23" fill="#b32936" font-weight="700">JP1: OPEN</text>
+<text x="250" y="1636.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">GND</text>
+<polyline points="340,1630 390,1630 390,1700 1010,1700 1010,1590 1090,1590" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="560,1450 560,1600" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="560" cy="1450" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<polyline points="560,1600 560,1610" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<rect x="548" y="1610" width="24" height="48" fill="white" stroke="#152836" stroke-width="3"/>
+<polyline points="560,1658 560,1670" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="590" y="1641.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="400">R4  10 kΩ</text>
+<polyline points="560,1670 560,1700" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="560" cy="1700" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<polyline points="940,1380 940,1410" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="940" cy="1380" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<polyline points="920,1410 960,1410" fill="none" stroke="#152836" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="920,1430 960,1430" fill="none" stroke="#152836" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="940,1430 940,1700" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="940" cy="1700" r="6" fill="#244858" stroke="#244858" stroke-width="1"/>
+<text x="690" y="1346.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">C3  100 nF: VCC to GND</text>
+<text x="955" y="1413.4" font-family="Arial,sans-serif" font-size="20" fill="#152836" font-weight="400">C3</text>
+<rect x="1090" y="1260" width="390" height="415" fill="#f2f6f8" stroke="#152836" stroke-width="3"/>
+<text x="1120" y="1309.84" font-family="Arial,sans-serif" font-size="27" fill="#152836" font-weight="700">RobotDyn dimmer</text>
+<text x="1110" y="1386.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">VCC</text>
+<text x="1110" y="1456.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">PSM</text>
+<text x="1110" y="1526.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">Z-C</text>
+<text x="1110" y="1596.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">GND</text>
+<polyline points="1240,1350 1240,1635" fill="none" stroke="#536773" stroke-width="2" stroke-linejoin="round"/>
+<text x="1270" y="1386.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">IN</text>
+<text x="1270" y="1456.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">N</text>
+<text x="1270" y="1526.16" font-family="Arial,sans-serif" font-size="23" fill="#152836" font-weight="400">OUT</text>
+<circle cx="1410" cy="1380" r="8" fill="white" stroke="#152836" stroke-width="3"/>
+<circle cx="1410" cy="1450" r="8" fill="white" stroke="#152836" stroke-width="3"/>
+<circle cx="1410" cy="1520" r="8" fill="white" stroke="#152836" stroke-width="3"/>
+<text x="1260" y="1588.4" font-family="Arial,sans-serif" font-size="20" fill="#b32936" font-weight="700">ALL EMPTY</text>
+<polyline points="1010,1700 1010,1715" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="986,1715 1034,1715" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="994,1725 1026,1725" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1003,1735 1017,1735" fill="none" stroke="#244858" stroke-width="4" stroke-linejoin="round"/>
+<text x="55" y="1782.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="400">PSM = timed trigger input, not ordinary PWM. Z-C = zero-cross output to GPIO6 through JP1.</text>
+<text x="55" y="1827.08" font-family="Arial,sans-serif" font-size="24" fill="#152836" font-weight="400">Use 3V3 for dimmer VCC; SSR remains on 5 V. All GND labels share the low-voltage return.</text>
+<text x="55" y="1871.16" font-family="Arial,sans-serif" font-size="23" fill="#b32936" font-weight="400">Boot: GPIO4 / GPIO5 LOW. Initial power check: disconnect GPIO5 too. No fan or mains connected.</text>
+</svg>

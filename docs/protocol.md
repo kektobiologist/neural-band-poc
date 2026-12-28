@@ -204,8 +204,11 @@ matches on two short phrases were not evidence of a protocol rule. The heuristic
 has been removed from the decoder and dashboard; only explicit space classes
 insert spaces. Meta's implicit word segmentation remains unknown.
 
-The reviewed sources do **not** settle the individual semantics of stream flags
-22/23, the complete meaning of boundary class 87 on consumer firmware, Meta's
+An additional [native-code investigation](handwriting-lifecycle-20261019.md)
+identifies stream 22 as Uniband updates and 23 as pipeline events in the saved
+Android schema, and finds richer handwriting decoding with configurable space
+handling. Their exact necessity and behavior on the glasses remain unverified.
+The reviewed sources do **not** settle the complete meaning of boundary class 87 on consumer firmware, Meta's
 implicit word segmentation, emoji-picker messages, or the latest haptic command
 format. We have not claimed those gaps are solved. Next useful captures would
 compare explicit space/pause gestures, emoji selection in the official app, and
@@ -233,7 +236,8 @@ After the existing L2CAP/AirShield, owner-trust, and input-service setup:
    value submessage must still exist. This fixed the initial failed preparation.
 3. On channel `0x8005`, enable input stream fields 4, 22, and 23 and check their
    acknowledgement. Write collection=1 and model=5; read both back separately.
-   The individual meanings of 22 and 23 remain unverified.
+   Android schema names 22/23 as Uniband/pipeline-event subscriptions; their
+   individual necessity in the current handwriting path remains unverified.
 4. Require at least five valid pipeline-3 samples before reporting Ready and
    starting the user capture timer. Do not treat a successful write alone as
    proof that handwriting is streaming.
